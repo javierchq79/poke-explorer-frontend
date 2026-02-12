@@ -1,42 +1,92 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+.page {
+  background-color: #212121;
+  color: white;
+  min-height: 100vh;
+  width: 100%; /* O 100vw */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* CENTRADO HORIZONTAL */
+  font-family: Arial, sans-serif;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* CENTRADO HORIZONTAL */
+  padding: 40px 0;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+  padding: 0 10px;
+}
+
+.nav__link {
+  color: #ffcb05;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.2rem;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.nav__link:hover {
+  background-color: #3d7dca;
+  color: white;
+}
+
+.pokemon-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 1000px;
+  padding: 20px 0;
+  justify-items: center; /* Centra las tarjetas en su celda */
+}
+
+.explorer__more-button {
+  display: block;
+  margin: 30px auto;
+  padding: 12px 35px;
+  background-color: #3d7dca;
+  color: #ffcb05;
+  border: 3px solid #ffcb05;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+.explorer__more-button:hover {
+  background-color: #ffcb05;
+  color: #3d7dca;
+  transform: scale(1.1);
+  box-shadow: 0 4px 15px rgba(255, 203, 5, 0.4);
+}
+
+/* Reglas para celulares (pantallas menores a 480px) */
+@media (max-width: 480px) {
+  .nav {
+    gap: 10px;
   }
-  to {
-    transform: rotate(360deg);
+  
+  .nav__link {
+    font-size: 1rem;
+    padding: 8px 12px;
   }
-}
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
+  .pokemon-container {
+    grid-template-columns: 1fr; /* Una sola columna en celulares muy chicos */
+    padding: 10px;
   }
-}
-
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
 }

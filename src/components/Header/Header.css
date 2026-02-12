@@ -1,0 +1,19 @@
+.header {
+  padding: 40px 0;
+  text-align: center;
+  width: 100%;
+  border-bottom: 1px solid #333;
+}
+
+.header__title {
+  margin: 0;
+  font-size: 3rem;
+  color: #ffcb05; /* El amarillo clásico de Pokémon */
+  text-shadow: 2px 2px #3d7dca; /* El azul clásico de Pokémon */
+}
+
+.header__subtitle {
+  margin-top: 10px;
+  color: #aaa;
+  font-size: 1.1rem;
+}

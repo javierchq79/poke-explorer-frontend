@@ -1,0 +1,44 @@
+.about {
+  max-width: 700px;
+  background-color: #333;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  margin: 20px auto;
+  border: 1px solid #444;
+  text-align: center;
+}
+
+.about__title {
+  color: #ffcb05; /* Amarillo Pokémon */
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px #3d7dca; /* Sombra azul */
+}
+
+.about__text {
+  color: #e0e0e0;
+  line-height: 1.6;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.about__tech {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.about__tag {
+  background-color: #e3350d; /* Rojo Pokéball */
+  color: white;
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}

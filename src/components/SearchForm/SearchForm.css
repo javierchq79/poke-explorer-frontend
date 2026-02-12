@@ -1,0 +1,52 @@
+.search-form {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  max-width: 500px;
+  margin: 20px 0;
+  padding: 0 20px; /* Margen interno para que no pegue a los bordes */
+  box-sizing: border-box;
+}
+
+.search-form__input {
+  flex: 1;
+  padding: 12px 20px;
+  border-radius: 25px;
+  border: 2px solid #3d7dca;
+  background-color: #f0f0f0;
+  color: #333;
+  font-size: 1rem;
+  outline: none;
+}
+
+.search-form__input:focus {
+  border-color: #ffcb05;
+  box-shadow: 0 0 8px rgba(255, 203, 5, 0.5);
+}
+
+.search-form__button {
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  background-color: #e3350d; /* Rojo Pokéball */
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.search-form__button:hover {
+  background-color: #b91d1d;
+  transform: scale(1.05);
+}
+
+@media (max-width: 550px) {
+  .search-form {
+    flex-direction: column; /* El botón se pone abajo del input en celulares */
+    align-items: stretch;
+  }
+
+  .search-form__button {
+    width: 100%;
+  }
+}
